@@ -1,0 +1,12 @@
+{
+  "name": "civicloop-database",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "seed": "node --env-file=.env seed/seed.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.121.0"
+  }
+}
